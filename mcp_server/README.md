@@ -2,6 +2,8 @@
 
 This directory contains the Model Context Protocol (MCP) server for the **Adam Network**. The server exposes all Adam Network client endpoints as standardized MCP tools, allowing AI agents and assistants (such as Anthropic Claude, Google Gemini, Ollama, and others) to interact directly with the Adam Network REST API.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-snow884-adam-network-30df6b3b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-snow884-adam-network-30df6b3b)
+
 ---
 
 ## 🛠 Features & Available Tools
